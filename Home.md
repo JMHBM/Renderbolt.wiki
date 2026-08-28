@@ -12,6 +12,7 @@ Renderbolt is an offline music visualizer. You bring a song and a still. It rend
 |---|---|
 | **Now** | [1.0.8](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8) |
 | **Designed by** | JMHBM |
+| **Built with** | [Grok](https://x.ai) (xAI) · [Jan-4B-Base-Instruct](https://menlo.ai) (Menlo Labs Research) |
 | **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Start here
@@ -23,5 +24,6 @@ Renderbolt is an offline music visualizer. You bring a song and a still. It rend
 - [Visual Engine](Visual-Engine) — 2D / 3D, FFmpeg
 - [Roadmap](Roadmap)
 - [Testing](Testing)
+- [Credits](Credits) — special thanks
 
 The README is the storefront. This wiki is the workshop.

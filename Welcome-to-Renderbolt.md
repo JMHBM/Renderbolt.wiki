@@ -19,5 +19,6 @@ Fedora / RPM last. macOS later. Nothing else ships until someone here has actual
 | [Studio](Studio) | 2D/3D styles, color, placement, shortcuts |
 | [Visual Engine](Visual-Engine) | ModernGL → FFmpeg, VA-API / AMF / NVENC |
 | [Roadmap](Roadmap) | Fedora, macOS, and what we refuse to do |
+| [Credits](Credits) | JMHBM, Grok, Jan — special thanks |
 
-Download **[1.0.8](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8)**. Designed by **JMHBM**. Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Download **[1.0.8](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8)**. Designed by **JMHBM**. Built with **Grok** (xAI) and **Jan-4B-Base-Instruct** (Menlo Labs Research). Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
