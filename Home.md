@@ -2,27 +2,26 @@
 
 Renderbolt is an offline music visualizer. You bring a song and a still. It renders a cinematic MP4 on your machine — no upload, no account, no watermark unless you want one.
 
-**Where we are:** the GitHub Release is **1.0.6** (Debian / Ubuntu `.deb`). **1.0.7** is on `main` and is not on Releases yet.
+**Where we are:** **1.0.7** is the public release. Windows installer + Debian / Ubuntu `.deb`.
 
-**Where we are going:** lock the Debian/Zorin `.deb`, then Windows 11, then macOS in a VM. RPM last.
+**Where we are going:** Fedora / RPM last, then macOS in a VM.
 
 ![Renderbolt studio](https://raw.githubusercontent.com/JMHBM/Renderbolt/main/docs/studio.png)
 
 | | |
 |---|---|
-| **Now** | [Debian / Ubuntu 1.0.6](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.6) |
+| **Now** | [1.0.7](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.7) |
 | **Designed by** | JMHBM |
 | **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Start here
 
 - [Welcome](Welcome-to-Renderbolt) — why this project exists
-
-- [Getting Started](Getting-Started) — install the `.deb` and render your first video
+- [Getting Started](Getting-Started) — Windows or `.deb`, first video
 - [Studio](Studio)
 - [Looks](Looks) — styles, colors, placement, shortcuts
-- [Visual Engine](Visual-Engine) — 2D / 3D, VA-API, FFmpeg
+- [Visual Engine](Visual-Engine) — 2D / 3D, FFmpeg
 - [Roadmap](Roadmap)
-- [Testing](Testing) — Fedora, Windows, macOS, and what comes after
+- [Testing](Testing)
 
 The README is the storefront. This wiki is the workshop.

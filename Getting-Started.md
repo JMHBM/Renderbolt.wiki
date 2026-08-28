@@ -1,19 +1,29 @@
 # Getting Started
 
-Renderbolt 1.0.6 is the Linux desktop app on GitHub Releases. The supported package is Debian-family **apt**: Debian, Ubuntu, and Zorin OS 18.
+Renderbolt **1.0.7** is the public release. Windows installer and Debian-family `.deb`.
 
-## Install (Debian / Ubuntu / Zorin OS)
+## Windows
 
-1. Download [`renderbolt_1.0.6_all.deb`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.6/renderbolt_1.0.6_all.deb) from the [v1.0.6 release](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.6).
+1. Download [`Renderbolt-1.0.7-setup.exe`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.7/Renderbolt-1.0.7-setup.exe) from the [1.0.7 release](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.7).
+2. Run the installer. 64-bit Windows 10 / 11.
+3. Open **Renderbolt** from the Start menu.
+
+Windows 11 already has WebView2. Windows 10 may need the [Evergreen runtime](https://developer.microsoft.com/microsoft-edge/webview2/). The installer is unsigned, so SmartScreen or Avast may warn the first time — that’s expected.
+
+Hardware encode when the driver is present: AMD AMF, NVIDIA NVENC, Intel QSV. Otherwise CPU. FFmpeg is bundled.
+
+## Debian / Ubuntu / Zorin OS
+
+1. Download [`renderbolt_1.0.7_all.deb`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.7/renderbolt_1.0.7_all.deb).
 2. Install it:
 
 ```bash
-sudo apt install ./renderbolt_1.0.6_all.deb
+sudo apt install ./renderbolt_1.0.7_all.deb
 ```
 
 3. Open **Renderbolt** from the app menu, or run `renderbolt`.
 
-### Dependencies
+### Dependencies (Linux)
 
 `apt` pulls these in. If you build from source, you want:
 
@@ -41,17 +51,6 @@ python3 desktop/renderbolt
 4. Pick **2D** or **3D**, then a style.
 5. Hit **Generate**.
 
-The live preview is a working sketch of the final frame. Export writes a real MP4 through FFmpeg.
+The preview is the picture on screen. Export writes a real MP4 through FFmpeg.
 
-Windows, macOS, Fedora, and other distros are not supported yet. See [Roadmap](Roadmap).
-
-
-## Headless render
-
-No window. Good for scripts and folders of tracks.
-
-```bash
-renderbolt render --audio song.mp3 --cover art.jpg --out out.mp4 --preset "Night Drive"
-```
-
-`--look` takes a JSON file from **Save look…** in the studio. `--preset` is one of: Night Drive, Live Session, Vinyl, After Hours, Neon Rain, Broadcast.
+Fedora / RPM and macOS are not on Releases yet. See [Roadmap](Roadmap).

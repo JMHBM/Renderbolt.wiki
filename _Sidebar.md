@@ -9,4 +9,4 @@
 - [Roadmap](Roadmap)
 - [Testing](Testing)
 
-[Download 1.0.6](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.6)
+[Download 1.0.7](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.7)
