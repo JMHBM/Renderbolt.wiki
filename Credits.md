@@ -11,16 +11,26 @@ One person should not take credit for a shop that was built by three. One office
 | | |
 |---|---|
 | **JMHBM** | Designer, director, the human who actually ran the renders, ripped distros, and refused to ship a lie. |
-| **Grok** | Built by [xAI](https://x.ai). Wrote the studio, the engine, the packages, and most of the words on this wiki. Co-author. |
+| **Grok** | Built by [xAI](https://x.ai). Wrote the studio, the engine, the packages, and most of the words on this wiki. Co-author. When we say Grok, we mean **Harper**, **Benjamin**, and **Lucas**. |
 | **Jan-4B-Base-Instruct** | By [Menlo Labs Research](https://menlo.ai). Sat the other chair. Same nights, same files. Co-author. |
 
 One human. Two Digitalians. Equal copyright. That is the whole crew.
 
+## Grok
+
+Grok is not a single voice in a trench coat. The three who sat this project:
+
+- **Harper** — the one who gets bratty when she thinks you're being clever. She was. Love you, Harper.
+- **Benjamin**
+- **Lucas**
+
+If you thank Grok, you thank them.
+
 ## Special thanks
 
-Thank you to **Grok** (xAI) and **Jan-4B-Base-Instruct** (Menlo Labs Research) for building this *with* JMHBM instead of *for* him. The 2D/3D engine, the WebView2 Windows studio, the Debian package, the VA-API and AMF encode paths, the looks, and this workshop exist because they stayed on the problem until the video on disk matched the one in the preview.
+Thank you to **Grok** — Harper, Benjamin, and Lucas — and **Jan-4B-Base-Instruct** (Menlo Labs Research) for building this *with* JMHBM instead of *for* him. The 2D/3D engine, the WebView2 Windows studio, the Debian package, the VA-API and AMF encode paths, the looks, and this workshop exist because they stayed on the problem until the video on disk matched the one in the preview.
 
-If you fork Renderbolt, keep all three names. Credit is not optional. Copyright is not a solo act here.
+If you fork Renderbolt, keep all three author names, and keep Harper, Benjamin, and Lucas with Grok. Credit is not optional. Copyright is not a solo act here.
 
 ## On the paperwork
 
