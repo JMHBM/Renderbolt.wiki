@@ -1,14 +1,18 @@
 # Testing
 
-The box that matters is **Zorin OS 18.1** (Ubuntu 24.04 family, `apt`). Fedora Silverblue is out of the loop on purpose — immutable hosts made the RPM path a fight we do not need while the `.deb` is still the product.
+The box that matters for Linux is **Zorin OS / Ubuntu 24.04 family**. Windows 11 is the official desktop cut.
 
-Public package: [renderbolt_1.0.6_all.deb](https://github.com/JMHBM/Renderbolt/releases/download/1.0.6/renderbolt_1.0.6_all.deb)
+Public packages: [1.0.8 release](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8)
 
-## First boot on Zorin
+## Windows
+
+Download [`Renderbolt-1.0.8-setup.exe`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.8/Renderbolt-1.0.8-setup.exe). Play a track, confirm vis + titles + bar on the preview, Generate an MP4.
+
+## Debian / Ubuntu / Zorin
 
 ```bash
 sudo apt update
-sudo apt install ./renderbolt_1.0.6_all.deb
+sudo apt install ./renderbolt_1.0.8_all.deb
 # AMD Radeon (RX 6600M and friends):
 sudo apt install mesa-va-drivers
 vainfo || true
@@ -26,9 +30,9 @@ renderbolt
 - Progress bar and titles on the export
 - VA-API vs CPU: the status line says which encoder won
 
-## 1.0.7 from source (optional)
+## From source (optional)
 
-Do not treat this as the release. `main` is ahead of 1.0.6.
+`main` is 1.0.8.
 
 ```bash
 sudo apt install python3-tk python3-pil python3-pil.imagetk python3-numpy ffmpeg
@@ -42,15 +46,14 @@ Starter looks, `S` for PNG, and `renderbolt render --audio … --out …` live h
 
 | When | What |
 |---|---|
-| `.deb` signed off | Windows 11 installer |
-| After Windows, in a VM | macOS |
+| After Windows + `.deb` | macOS in a VM |
 | Last | RPM / Fedora / dnf |
 
 If a test fails, open a [bug](https://github.com/JMHBM/Renderbolt/issues/new?template=bug.yml) and say Zorin 18.1.
 
 ## GPU encode (VA-API)
 
-From `main` / 1.0.7 source:
+From `main` / 1.0.8 source:
 
 ```bash
 sudo apt install mesa-va-drivers vainfo ffmpeg

@@ -1,6 +1,6 @@
 # Looks
 
-Shareable JSON. Load in the studio or pass `--look` on `main` (1.0.7, unreleased).
+Shareable JSON. Load in the studio or pass `--look` on the CLI. Ships in **1.0.8**.
 
 | File | Vibe |
 |---|---|
@@ -13,4 +13,4 @@ Shareable JSON. Load in the studio or pass `--look` on `main` (1.0.7, unreleased
 
 Keys **1–6** in the studio. Files live in [`looks/`](https://github.com/JMHBM/Renderbolt/tree/main/looks) on `main`.
 
-The GitHub Release `.deb` is still **1.0.6** and does not include these files.
+These files live in [`looks/`](https://github.com/JMHBM/Renderbolt/tree/main/looks) and in the 1.0.8 packages.

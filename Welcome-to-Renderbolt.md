@@ -4,7 +4,7 @@ You made it. This is the workshop.
 
 Renderbolt turns a song and a still into a cinematic MP4 **on your machine**. No upload. No account. No cloud queue chewing on your track.
 
-**1.0.7 is the public release.** Windows installer and Debian / Ubuntu `.deb`.
+**1.0.8 is the public release.** Windows installer and Debian / Ubuntu `.deb`.
 
 Fedora / RPM last. macOS later. Nothing else ships until someone here has actually run it.
 
@@ -20,4 +20,4 @@ Fedora / RPM last. macOS later. Nothing else ships until someone here has actual
 | [Visual Engine](Visual-Engine) | ModernGL → FFmpeg, VA-API / AMF / NVENC |
 | [Roadmap](Roadmap) | Fedora, macOS, and what we refuse to do |
 
-Download **[1.0.7](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.7)**. Designed by **JMHBM**. Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Download **[1.0.8](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8)**. Designed by **JMHBM**. Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

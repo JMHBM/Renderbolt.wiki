@@ -2,7 +2,7 @@
 
 Renderbolt is an offline music visualizer. You bring a song and a still. It renders a cinematic MP4 on your machine — no upload, no account, no watermark unless you want one.
 
-**Where we are:** **1.0.7** is the public release. Windows installer + Debian / Ubuntu `.deb`.
+**Where we are:** **1.0.8** is the public release. Windows installer + Debian / Ubuntu `.deb`.
 
 **Where we are going:** Fedora / RPM last, then macOS in a VM.
 
@@ -10,7 +10,7 @@ Renderbolt is an offline music visualizer. You bring a song and a still. It rend
 
 | | |
 |---|---|
-| **Now** | [1.0.7](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.7) |
+| **Now** | [1.0.8](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8) |
 | **Designed by** | JMHBM |
 | **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 

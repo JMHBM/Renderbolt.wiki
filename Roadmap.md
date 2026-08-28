@@ -1,6 +1,6 @@
 # Roadmap
 
-This is a living list, not a contract. GitHub Release is **1.0.7**. Nothing else ships until it is actually tested.
+This is a living list, not a contract. GitHub Release is **1.0.8**. Nothing else ships until it is actually tested.
 
 ## Order of operations
 
@@ -9,7 +9,7 @@ This is a living list, not a contract. GitHub Release is **1.0.7**. Nothing else
 3. **macOS** — no Mac on the desk, so this is a VM (and later a real Mac if one shows up). VideoToolbox. No download until a VM run has actually exported a file.
 4. **RPM / Fedora / other distros last.** An RPM was built once. It stays off Releases until someone installs it on a mutable Fedora and says it works.
 
-## Now — 1.0.7 on Releases
+## Now — 1.0.8 on Releases
 
 - Windows installer (WebView2 studio)
 - Debian / Ubuntu / Zorin `.deb`

@@ -1,10 +1,10 @@
 # Getting Started
 
-Renderbolt **1.0.7** is the public release. Windows installer and Debian-family `.deb`.
+Renderbolt **1.0.8** is the public release. Windows installer and Debian-family `.deb`.
 
 ## Windows
 
-1. Download [`Renderbolt-1.0.7-setup.exe`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.7/Renderbolt-1.0.7-setup.exe) from the [1.0.7 release](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.7).
+1. Download [`Renderbolt-1.0.8-setup.exe`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.8/Renderbolt-1.0.8-setup.exe) from the [1.0.8 release](https://github.com/JMHBM/Renderbolt/releases/tag/1.0.8).
 2. Run the installer. 64-bit Windows 10 / 11.
 3. Open **Renderbolt** from the Start menu.
 
@@ -14,11 +14,11 @@ Hardware encode when the driver is present: AMD AMF, NVIDIA NVENC, Intel QSV. Ot
 
 ## Debian / Ubuntu / Zorin OS
 
-1. Download [`renderbolt_1.0.7_all.deb`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.7/renderbolt_1.0.7_all.deb).
+1. Download [`renderbolt_1.0.8_all.deb`](https://github.com/JMHBM/Renderbolt/releases/download/1.0.8/renderbolt_1.0.8_all.deb).
 2. Install it:
 
 ```bash
-sudo apt install ./renderbolt_1.0.7_all.deb
+sudo apt install ./renderbolt_1.0.8_all.deb
 ```
 
 3. Open **Renderbolt** from the app menu, or run `renderbolt`.
